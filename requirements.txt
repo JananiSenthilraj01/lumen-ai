@@ -1,4 +1,5 @@
 streamlit
-groq
-python-dotenv
-pypdf
+pandas
+scikit-learn
+joblib
+altair
