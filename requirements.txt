@@ -1,10 +1,4 @@
 streamlit
 groq
 python-dotenv
-pandas
-numpy
-scikit-learn
-PyMuPDF
-matplotlib
-sqlalchemy
-pytest
+pypdf
